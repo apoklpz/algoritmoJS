@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade · Lógica (um embaixo do outro · responsivo)</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Atividade · Lógica</h1>
+            <p>Algoritmos em JavaScript</p>
+        </header>
+
+        <!-- cards um abaixo do outro -->
+        <div class="cards-stack">
+            <!-- 1 · ANTECESSOR / SUCESSOR -->
+            <div class="card">
+                <h2><span>1</span> Antecessor e Sucessor</h2>
+                <p>Leia um número inteiro e mostre seu antecessor e sucessor.</p>
+                <div class="input-group">
+                    <label>🔢 Número inteiro</label>
+                    <input type="number" id="num1" value="10" step="1">
+                </div>
+                <button onclick="calcExercicio1()">Calcular</button>
+                <div class="result-box" id="result1">← resultado</div>
+            </div>
+
+            <!-- 2 · DOBRO E TRIPLO -->
+            <div class="card">
+                <h2><span>2</span> Dobro e Triplo</h2>
+                <p>Leia um número e mostre seu dobro e triplo.</p>
+                <div class="input-group">
+                    <label>🔢 Número</label>
+                    <input type="number" id="num2" value="7" step="any">
+                </div>
+                <button onclick="calcExercicio2()">Calcular</button>
+                <div class="result-box" id="result2">← resultado</div>
+            </div>
+
+            <!-- 3 · ÁREA DO RETÂNGULO -->
+            <div class="card">
+                <h2><span>3</span> Área do retângulo</h2>
+                <p>Leia base e altura e calcule a área (base × altura).</p>
+                <div class="double-input">
+                    <div class="input-group">
+                        <label>📐 Base</label>
+                        <input type="number" id="base3" value="5.2" step="any">
+                    </div>
+                    <div class="input-group">
+                        <label>📏 Altura</label>
+                        <input type="number" id="altura3" value="3.8" step="any">
+                    </div>
+                </div>
+                <button onclick="calcExercicio3()">Calcular área</button>
+                <div class="result-box" id="result3">← resultado</div>
+            </div>
+
+            <!-- 4 · IDADE EM DIAS -->
+            <div class="card">
+                <h2><span>4</span> Idade em dias</h2>
+                <p>Leia a idade em anos e converta para dias (365 dias/ano).</p>
+                <div class="input-group">
+                    <label>🎂 Idade (anos)</label>
+                    <input type="number" id="idade4" value="22" step="1" min="0">
+                </div>
+                <button onclick="calcExercicio4()">Converter</button>
+                <div class="result-box" id="result4">← resultado</div>
+            </div>
+
+            <!-- 5 · MAIOR DE IDADE? -->
+            <div class="card">
+                <h2><span>5</span> Maior de idade?</h2>
+                <p>Informe se a pessoa é maior de idade (≥ 18 anos).</p>
+                <div class="input-group">
+                    <label>🧑 Idade</label>
+                    <input type="number" id="idade5" value="17" step="1" min="0">
+                </div>
+                <button onclick="calcExercicio5()">Verificar</button>
+                <div class="result-box" id="result5">← resultado</div>
+            </div>
+        </div>
+
+        <footer>
+            <span>✏️ {David Syllva}</span>
+        </footer>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
